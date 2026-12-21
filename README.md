@@ -1,8 +1,9 @@
 # Hi, I'm Yusra 👋
 
-Data analyst based in Manchester, UK, moving into data science.
-I spent two years building ETL pipelines, tuning SQL and rolling out Power BI
-reporting for large FMCG clients. Now I build ML models and LLM-powered
+BI Solutions Lead based in Manchester, UK, moving into data science.
+I lead BI work remotely at TechnOrion LLC, after two years building ETL
+pipelines, tuning SQL and rolling out Power BI reporting for large FMCG
+clients at Centegy Technologies. Now I build ML models and LLM-powered
 analysis with Python and Claude, and I measure whether they actually work.
 
 **Open to:** Data Analyst · BI Developer · Analytics Engineer · Junior Data Scientist
