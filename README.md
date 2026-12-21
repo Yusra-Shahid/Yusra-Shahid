@@ -6,6 +6,8 @@ pipelines, tuning SQL and rolling out Power BI reporting for large FMCG
 clients at Centegy Technologies. Now I build ML models and LLM-powered
 analysis with Python and Claude, and I measure whether they actually work.
 
+🌐 **Portfolio:** [yusra-shahid.github.io](https://yusra-shahid.github.io)
+
 **Open to:** Data Analyst · BI Developer · Analytics Engineer · Junior Data Scientist
 (UK, hybrid or remote)
 
@@ -31,4 +33,4 @@ Claude API and Claude Code · Git · Jira
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/yusra-shahid-507007171/)
+[Portfolio](https://yusra-shahid.github.io) · [LinkedIn](https://www.linkedin.com/in/yusra-shahid-507007171/)
