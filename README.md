@@ -15,6 +15,8 @@ on machine learning and LLM-based analysis.
 | Work | What it is | Stack |
 |---|---|---|
 | Reporting platform for L'Oréal and Lipton (Centegy, 2023–2025) | Power BI platform combining each client's primary and secondary sales data | Power BI, SSIS, SQL Server |
+| [Manufacturing process dashboard](https://github.com/Yusra-Shahid/manufacturing-dashboard) | Simulated production line monitored with OEE, downtime, cycle time and SPC control charts | Python, SQL (SQLite), Power BI |
+| [Power BI portfolio](https://github.com/Yusra-Shahid/powerbi-portfolio) | Pokémon stats explorer and DinoPark operations dashboard with DAX KPIs against targets | Power BI, DAX |
 | AI adoption across industries | Self-led analysis of AI adoption by industry, country and over time | Python, pandas, seaborn |
 | [Final year project](https://github.com/Yusra-Shahid/FinalYearProject) | MERN healthcare platform connecting patients and doctors | MongoDB, Express, React, Node.js |
 
