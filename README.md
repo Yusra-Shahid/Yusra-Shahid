@@ -21,3 +21,7 @@ analysis with Python and Claude, and I measure whether they actually work.
 
 SQL · Python (pandas, scikit-learn) · Power BI · dbt · DuckDB · ETL ·
 Claude API and Claude Code · Git · Jira
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/yusra-shahid-507007171/)
