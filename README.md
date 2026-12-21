@@ -22,6 +22,12 @@ analysis with Python and Claude, and I measure whether they actually work.
 SQL · Python (pandas, scikit-learn) · Power BI · dbt · DuckDB · ETL ·
 Claude API and Claude Code · Git · Jira
 
+## Certifications
+
+- NCFE Level 3 Certificate in Data, Netcom Training (2026)
+- Python 101 for Data Science, IBM SkillsBuild (2026)
+- Cloud Software Architecture (AWS), TPS Worldwide with P@SHA and PSEB
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/yusra-shahid-507007171/)
